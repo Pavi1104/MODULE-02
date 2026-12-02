@@ -1,0 +1,38 @@
+[
+  {
+    "id": 101,
+    "name": "Aarav",
+    "course": "Python",
+    "marks": 88.5
+  },
+  {
+    "id": 102,
+    "name": "Diya",
+    "course": "Python",
+    "marks": 76.0
+  },
+  {
+    "id": 1,
+    "name": "Pavi",
+    "course": "CSE",
+    "marks": 99.0
+  },
+  {
+    "id": 2,
+    "name": "Lakshu",
+    "course": "CYBER",
+    "marks": 99.0
+  },
+  {
+    "id": 3,
+    "name": "SASI",
+    "course": "MECH",
+    "marks": 100.0
+  },
+  {
+    "id": 4,
+    "name": "Vara",
+    "course": "M.A",
+    "marks": 100.0
+  }
+]
